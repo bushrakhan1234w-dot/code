@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Bushra Travel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">BUSHRA<span>.</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="page-heading">
+  <span class="tag">GET IN TOUCH</span>
+  <h1>Let's Plan Your <span>Journey.</span></h1>
+  <p>Contact us for Hajj, Umrah and travel enquiries.</p>
+</section>
+
+<section class="contact-section">
+
+  <div class="contact-info">
+    <h2>Contact Information</h2>
+    <p>We are ready to help you plan your next journey.</p>
+
+    <h3>✉ Email</h3>
+    <p>hello@bushratravel.com</p>
+
+    <h3>☎ Phone</h3>
+    <p>+92 300 0000000</p>
+
+    <h3>⌖ Location</h3>
+    <p>Karachi, Pakistan</p>
+  </div>
+
+  <form id="contactForm" class="contact-form">
+
+    <h2>Send an Enquiry</h2>
+
+    <label>Full Name</label>
+    <input type="text" name="name" required placeholder="Enter your name">
+
+    <label>Email Address</label>
+    <input type="email" name="email" required placeholder="Enter your email">
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required placeholder="+92">
+
+    <label>Select Package</label>
+    <select name="package" id="packageSelect" required>
+      <option value="">Choose Package</option>
+      <option>Economy Umrah</option>
+      <option>Premium Umrah</option>
+      <option>Deluxe Umrah</option>
+      <option>Hajj</option>
+    </select>
+
+    <label>Message</label>
+    <textarea name="message" rows="5" placeholder="Your message"></textarea>
+
+    <button type="submit" class="btn">Submit Enquiry ↗</button>
+
+    <p id="formMessage"></p>
+
+  </form>
+</section>
+
+<footer>
+  <h2>BUSHRA TRAVEL.</h2>
+  <p>© 2026 Bushra Travel. All rights reserved.</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
